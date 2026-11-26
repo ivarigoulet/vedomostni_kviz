@@ -1,0 +1,327 @@
+[
+  {
+    "text": "Jaké je hlavní město Polska?",
+    "moznosti": [
+      "Krakov",
+      "Varšava",
+      "Gdaňsk",
+      "Vratislav"
+    ],
+    "spravna": "Varšava",
+    "kategorie": "Zeměpis",
+    "obtiznost": "Lehká",
+    "vysvetleni": "Varšava je hlavní město Polska. Leží na řece Visle."
+  },
+  {
+    "text": "Ve kterém roce vzniklo Československo?",
+    "moznosti": [
+      "1914",
+      "1938",
+      "1945",
+      "1918"
+    ],
+    "spravna": "1918",
+    "kategorie": "Historie",
+    "obtiznost": "Lehká",
+    "vysvetleni": "Samostatné Československo vzniklo 28. října 1918."
+  },
+  {
+    "text": "Jak se jmenuje hlavní hrdina filmové série o mladém kouzelníkovi z Bradavic?",
+    "moznosti": [
+      "Harry Potter",
+      "Ron Weasley",
+      "Draco Malfoy",
+      "Neville Longbottom"
+    ],
+    "spravna": "Harry Potter",
+    "kategorie": "Filmy",
+    "obtiznost": "Lehká",
+    "vysvetleni": "Filmová série nese jméno svého hlavního hrdiny, Harryho Pottera."
+  },
+  {
+    "text": "Která řeka protéká Prahou?",
+    "moznosti": [
+      "Labe",
+      "Morava",
+      "Vltava",
+      "Odra"
+    ],
+    "spravna": "Vltava",
+    "kategorie": "Zeměpis",
+    "obtiznost": "Lehká",
+    "vysvetleni": "Vltava protéká Prahou a pod Karlovým mostem."
+  },
+  {
+    "text": "Jaké je hlavní město Austrálie?",
+    "moznosti": [
+      "Sydney",
+      "Canberra",
+      "Melbourne",
+      "Perth"
+    ],
+    "spravna": "Canberra",
+    "kategorie": "Zeměpis",
+    "obtiznost": "Střední",
+    "vysvetleni": "Hlavním městem Austrálie je Canberra."
+  },
+  {
+    "text": "Kterým z těchto měst protéká Dunaj?",
+    "moznosti": [
+      "Varšava",
+      "Berlín",
+      "Madrid",
+      "Budapešť"
+    ],
+    "spravna": "Budapešť",
+    "kategorie": "Zeměpis",
+    "obtiznost": "Střední",
+    "vysvetleni": "Dunaj protéká Budapeští a odděluje její části Budín a Pešť."
+  },
+  {
+    "text": "Které pohoří tvoří část běžně uváděné hranice mezi Evropou a Asií?",
+    "moznosti": [
+      "Ural",
+      "Alpy",
+      "Pyreneje",
+      "Karpaty"
+    ],
+    "spravna": "Ural",
+    "kategorie": "Zeměpis",
+    "obtiznost": "Těžká",
+    "vysvetleni": "Hranice mezi Evropou a Asií se obvykle vede mimo jiné podél pohoří Ural."
+  },
+  {
+    "text": "Kdo byl prvním prezidentem Československa?",
+    "moznosti": [
+      "Edvard Beneš",
+      "Václav Havel",
+      "Tomáš Garrigue Masaryk",
+      "Emil Hácha"
+    ],
+    "spravna": "Tomáš Garrigue Masaryk",
+    "kategorie": "Historie",
+    "obtiznost": "Lehká",
+    "vysvetleni": "Tomáš Garrigue Masaryk byl zvolen prvním československým prezidentem v roce 1918."
+  },
+  {
+    "text": "Ve kterém roce padla Berlínská zeď?",
+    "moznosti": [
+      "1961",
+      "1989",
+      "1979",
+      "1993"
+    ],
+    "spravna": "1989",
+    "kategorie": "Historie",
+    "obtiznost": "Střední",
+    "vysvetleni": "Hraniční přechody mezi východní a západní částí Berlína se otevřely 9. listopadu 1989."
+  },
+  {
+    "text": "Který panovník založil Univerzitu Karlovu?",
+    "moznosti": [
+      "Rudolf II.",
+      "Josef II.",
+      "Václav IV.",
+      "Karel IV."
+    ],
+    "spravna": "Karel IV.",
+    "kategorie": "Historie",
+    "obtiznost": "Střední",
+    "vysvetleni": "Karel IV. založil univerzitu v Praze v roce 1348."
+  },
+  {
+    "text": "Kterou pařížskou pevnost dobyli povstalci 14. července 1789?",
+    "moznosti": [
+      "Bastilu",
+      "Louvre",
+      "Versailles",
+      "Invalidovnu"
+    ],
+    "spravna": "Bastilu",
+    "kategorie": "Historie",
+    "obtiznost": "Těžká",
+    "vysvetleni": "Dobytí Bastily se stalo jedním ze symbolů začátku Francouzské revoluce."
+  },
+  {
+    "text": "Jak se jmenuje rybka, kterou hledá její otec v animovaném filmu od Pixaru?",
+    "moznosti": [
+      "Dory",
+      "Nemo",
+      "Marlin",
+      "Gill"
+    ],
+    "spravna": "Nemo",
+    "kategorie": "Filmy",
+    "obtiznost": "Lehká",
+    "vysvetleni": "Ve filmu Hledá se Nemo pátrá Marlin po svém synovi Nemovi."
+  },
+  {
+    "text": "Jakou barvu má pilulka, kterou si Neo vybere ve filmu Matrix?",
+    "moznosti": [
+      "Modrou",
+      "Zelenou",
+      "Bílou",
+      "Červenou"
+    ],
+    "spravna": "Červenou",
+    "kategorie": "Filmy",
+    "obtiznost": "Střední",
+    "vysvetleni": "Neo si vybere červenou pilulku, aby poznal pravdu o Matrixu."
+  },
+  {
+    "text": "Kde má být zničen Jeden prsten ve filmové trilogii Pán prstenů?",
+    "moznosti": [
+      "V Hoře osudu",
+      "V Roklince",
+      "V Železném pasu",
+      "V Helmově žlebu"
+    ],
+    "spravna": "V Hoře osudu",
+    "kategorie": "Filmy",
+    "obtiznost": "Střední",
+    "vysvetleni": "Prsten má být zničen v ohni Hory osudu, kde ho Sauron ukoval."
+  },
+  {
+    "text": "Kdo režíroval film Počátek (Inception)?",
+    "moznosti": [
+      "Steven Spielberg",
+      "James Cameron",
+      "Christopher Nolan",
+      "Ridley Scott"
+    ],
+    "spravna": "Christopher Nolan",
+    "kategorie": "Filmy",
+    "obtiznost": "Těžká",
+    "vysvetleni": "Počátek, film o pronikání do snů, režíroval Christopher Nolan."
+  },
+  {
+    "text": "Co v Pythonu vrátí výraz len(\"Python\")?",
+    "moznosti": [
+      "5",
+      "6",
+      "7",
+      "\"Python\""
+    ],
+    "spravna": "6",
+    "kategorie": "Programování",
+    "obtiznost": "Lehká",
+    "vysvetleni": "Funkce len vrací počet znaků v řetězci. Python má šest znaků."
+  },
+  {
+    "text": "Který zápis v Pythonu vytvoří seznam čísel?",
+    "moznosti": [
+      "[1, 2, 3]",
+      "(1, 2, 3)",
+      "{1, 2, 3}",
+      "\"1, 2, 3\""
+    ],
+    "spravna": "[1, 2, 3]",
+    "kategorie": "Programování",
+    "obtiznost": "Lehká",
+    "vysvetleni": "Hranaté závorky zde vytvoří seznam. Další možnosti tvoří n-tici, množinu a řetězec."
+  },
+  {
+    "text": "Jak se v Pythonu jmenuje metoda, kterou běžně používáme k nastavení počátečních atributů instance?",
+    "moznosti": [
+      "__str__",
+      "__len__",
+      "__call__",
+      "__init__"
+    ],
+    "spravna": "__init__",
+    "kategorie": "Programování",
+    "obtiznost": "Střední",
+    "vysvetleni": "Metoda __init__ inicializuje nově vytvořenou instanci. Může do ní například uložit hodnoty atributů přes self."
+  },
+  {
+    "text": "Co vrátí slovník při volání {\"Eva\": 20}.get(\"Jana\"), když klíč Jana chybí?",
+    "moznosti": [
+      "Vyvolá KeyError",
+      "0",
+      "None",
+      "Prázdný řetězec"
+    ],
+    "spravna": "None",
+    "kategorie": "Programování",
+    "obtiznost": "Střední",
+    "vysvetleni": "Metoda get při chybějícím klíči vrátí None, pokud jí nepředáš jinou výchozí hodnotu."
+  },
+  {
+    "text": "Co vypíše Python po provedení příkazů na samostatných řádcích?\na = [1, 2]\nb = a\nb.append(3)\nprint(a)",
+    "moznosti": [
+      "[1, 2]",
+      "[3]",
+      "Vyvolá NameError",
+      "[1, 2, 3]"
+    ],
+    "spravna": "[1, 2, 3]",
+    "kategorie": "Programování",
+    "obtiznost": "Těžká",
+    "vysvetleni": "Přiřazením b = a obě proměnné odkazují na stejný seznam. Metoda append tento seznam upraví."
+  },
+  {
+    "text": "Která součást počítače vykonává instrukce běžného programu?",
+    "moznosti": [
+      "SSD",
+      "Napájecí zdroj",
+      "Procesor (CPU)",
+      "Síťová karta"
+    ],
+    "spravna": "Procesor (CPU)",
+    "kategorie": "Architektura počítačů",
+    "obtiznost": "Lehká",
+    "vysvetleni": "Procesor načítá a vykonává instrukce programu."
+  },
+  {
+    "text": "Která z těchto pamětí typicky ztratí svůj obsah po vypnutí napájení?",
+    "moznosti": [
+      "Operační paměť RAM",
+      "SSD",
+      "Paměťová karta SD",
+      "Pevný disk HDD"
+    ],
+    "spravna": "Operační paměť RAM",
+    "kategorie": "Architektura počítačů",
+    "obtiznost": "Lehká",
+    "vysvetleni": "Běžná operační paměť je volatilní. K uchování dat potřebuje napájení."
+  },
+  {
+    "text": "Proč procesor používá mezipaměť (cache)?",
+    "moznosti": [
+      "K trvalému ukládání souborů uživatele",
+      "K ochlazování procesoru",
+      "Ke zvýšení kapacity SSD",
+      "Ke zrychlení přístupu k nedávno použitým datům a instrukcím"
+    ],
+    "spravna": "Ke zrychlení přístupu k nedávno použitým datům a instrukcím",
+    "kategorie": "Architektura počítačů",
+    "obtiznost": "Střední",
+    "vysvetleni": "Obsah uložený v cache může procesor získat rychleji než z operační paměti."
+  },
+  {
+    "text": "Co umožňuje zřetězené zpracování instrukcí (pipelining)?",
+    "moznosti": [
+      "Ukládání dat po vypnutí napájení",
+      "Souběžné zpracování různých fází několika instrukcí",
+      "Vykonávání programu bez procesoru",
+      "Změnu instrukční sady za běhu programu"
+    ],
+    "spravna": "Souběžné zpracování různých fází několika instrukcí",
+    "kategorie": "Architektura počítačů",
+    "obtiznost": "Střední",
+    "vysvetleni": "Zatímco se jedna instrukce vykonává, další může být například ve fázi dekódování."
+  },
+  {
+    "text": "Co může superskalární jádro udělat během jednoho taktu, pokud má k dispozici dostatek nezávislých instrukcí a vhodné jednotky?",
+    "moznosti": [
+      "Vydat více instrukcí k vykonání",
+      "Vykonávat pouze instrukce z jednoho konkrétního programu",
+      "Přepsat obsah paměti RAM při každé instrukci",
+      "Zvýšit počet fyzických jader"
+    ],
+    "spravna": "Vydat více instrukcí k vykonání",
+    "kategorie": "Architektura počítačů",
+    "obtiznost": "Těžká",
+    "vysvetleni": "Superskalární jádro může v jednom taktu vydat více instrukcí do různých výpočetních jednotek."
+  }
+]
